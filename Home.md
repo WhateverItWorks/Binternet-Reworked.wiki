@@ -1,1 +1,1 @@
-A custom Pinterest frontend, made in PHP.
+An alternative frontend for Pinterest focused on privacy.
